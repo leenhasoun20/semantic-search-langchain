@@ -22,3 +22,5 @@ data/processed_chunks.jsonl
 
 # Generated FAISS index
 data/faiss_index/
+# API keys and environment variables
+.env
